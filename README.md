@@ -1,2 +1,1 @@
-# Seating Planner demo
-Fictional data only. Manual unencrypted export; no authentication or OneDrive sync. Upload all application files to repository root and enable Pages from main / root. Offline app shell requires successful initial online load.
+Version 3.4 TEST ONLY. HTTPS required. Encrypted IndexedDB vault; PBKDF2 SHA-256 600000 iterations and AES-GCM. Manual encrypted JSON backup and restore. Save backup to school OneDrive via Files. No real pupil data until independent security review, school approval and device testing. No automatic OneDrive sync. Browser storage can be cleared. Keep passphrase safe. Existing CSV import matches names, bulk photos match exact filenames. Do not upload data to GitHub.
