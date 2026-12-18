@@ -1,29 +1,25 @@
-# ClassView 3.7 — fictional-data test build
+# ClassView 3.8 — fictional-data test build
 
-## Update
-1. Before updating, export and verify a backup from ClassView 3.6. Do not delete the existing app or browser storage.
-2. Extract the ZIP. Upload all six files to the root of your existing seating-planner GitHub Pages repository, replacing the originals. Keep the established URL, origin and path. Never upload pupil exports, backups or photos to GitHub.
-3. Commit only when ready. Open the same app URL while online. If the previous interface persists, close and reopen the app online and reload; do not clear website data. Check Settings shows ClassView 3.7.
-4. Test with fictional data on your physical iPad before considering real data.
+## Upgrade
+Back up your current app first. Keep the same GitHub Pages URL and browser storage. Replace the six app files with this ZIP's files; do not upload the separate fictional import pack or any pupil records/backups. Reload online. Settings should show ClassView 3.8. Do not erase local website data to refresh an update.
 
-## What's changed
-- Adaptive sidebar and dashboard; separate classes, classrooms, insights and settings.
-- Wide teaching canvas, compact bottom controls, more menu, focus mode, fit controls and native-inspired panels.
-- History CSV export; privacy no longer shows pupil initials or unseated names.
-- Existing classroom editor, pupil details, class wizard, seating engine, importers and local data format retained.
-- Room selection from the dashboard assigns the room to the current class on confirmation.
+## Changes
+- Larger pupil photos and names; compact icon flags and participation counters only when nonzero.
+- Teaching toolbar has direct attendance, select pupil, seating, end lesson, pupils, room, history and class-details controls. Pupils opens grouped management and import actions. Focus hides secondary actions.
+- Class names, subjects, year groups and colours editable; classroom and furniture renaming. Class deletion requires explicit confirmation.
+- Individual flag manager with icon choice and migration of existing pupil flags on rename. In-use flags cannot be removed.
+- Seat size and position use individual numeric fields. Class setup uses clearer step indicators, labelled fields and grouped actions.
+- New storage starts with zero pupils and classes; a generic 32-seat room template remains available. Existing records, including prior demo classes, are not automatically removed. Delete unwanted classes explicitly using Edit class.
 
 ## Storage and safeguards
-No new external services, tracking, CDN, automatic cloud sync or network data transfer. IndexedDB name seating-vault, version 1, AES-GCM sealed record and backup format seating-plain-v35 retained. Existing passphrase-protected vaults remain locked until the passphrase is supplied. Device mode stores its nonextractable encryption key beside the ciphertext, so it is not independent protection against malicious app code or access to the unlocked browser. Standard backups are readable JSON; encrypted backups require a separate passphrase. Save manually to approved school OneDrive; the app cannot verify where it was saved. The service worker cache version is updated without changing the database.
+Existing IndexedDB seating-vault v1, sealed record format and plain backup format seating-plain-v35 remain unchanged. Empty class lists are now accepted. Device mode retains its encryption key with local ciphertext, not independent protection against malicious app code. Encrypted backups use a separate passphrase; readable backups must be stored manually in approved school OneDrive. No automatic cloud sync, external services, CDN or tracking. The service worker cache version changes without changing the database. The lock and privacy safeguards remain. Do not use real pupil records prior to school approval and independent security review.
 
-## Verification and limits
-JavaScript syntax checks and a fictional-data Node harness passed: dashboard navigation, selecting a pupil excluding absentees and prioritising fewer ticks, end lesson/history, swap/undo, seating generation, room add/undo/redo, snap state, CSV parsing, flags, privacy state, AES-GCM ciphertext round trip and passphrase-encrypted backup restoration. The harness used a mock DOM and persistence adapter; it does not validate actual Safari rendering, pointer gestures, offline service worker operation, file picker, real IndexedDB migration or device storage. The isolated browser could not reach the local test server, and file URLs were blocked; no visual inspection or live iPad test was possible. Do not rely on this as a security review or production readiness certification.
+## Verification
+Syntax and mocked-DOM/model tests passed for a new empty data set, dashboard routes, selection, absence, participation history, swaps and seating, room edits/undo/redo, snap, CSV parsing, flags, privacy state, AES-GCM and passphrase backup round trip. The separate test fixture was rendered and inspected; CSV, DOCX and filenames match. Actual iPad rendering, file picker, browser IndexedDB migration and import UI need testing on a physical iPad. Existing user data was not accessed or changed.
 
-## iPad acceptance test
-- Verify Home, Classes, Rooms, Insights and Settings; open each fictional class and return home.
-- Check the seating plan fills the landscape viewport; test focus, fit all, fit width, zoom and scrolling.
-- Try attendance, multiple ticks, picker, strategies, privacy mode, end lesson and CSV history.
-- Try add/move/resize/rotate/duplicate/delete room furniture and desks, undo/redo, snap and row moves.
-- Try class wizard, CSV/Word photo imports, bulk edits and photo upload. Use fictional pupils only.
-- Verify the 3.6 backup restores, offline opening works after online loading, changes survive reopening, and both storage modes work as expected. Do not erase existing records to troubleshoot.
-- School approval and independent security review are required before real pupil data. No learner data was used in development.
+## iPad test
+1. Back up before updating. Confirm Settings displays 3.8 and existing classes remain.
+2. Create a fictional class; import the separate CSV and Word photo sheet. Confirm 28 pupils, images, flags and strategies.
+3. Check names, photos, multiple icons, ticks and toolbar. Test focus and privacy.
+4. Rename class, room, furniture and flag; verify the existing pupil flags update when renamed.
+5. Test class wizard, classroom tools, random selection, attendance, lesson history, backup/restore and offline reopening.
