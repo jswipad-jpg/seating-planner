@@ -1,7 +1,7 @@
-# ClassView 3.9 — fictional-data test release
+# ClassView 3.9.3 — fictional-data test release
 
 ## Install
-Before updating, export a backup from 3.8 and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.9. Do not clear browser data to refresh.
+Before updating, export a backup from 3.8 and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.9.3. Do not clear browser data to refresh.
 
 Use the separate 3.8 fictional import pack for testing. A fresh install has no learner data; the standard blank classroom template has 32 seat positions.
 
@@ -27,3 +27,26 @@ IndexedDB seating-vault version 1, AES-GCM sealed record and old backup formats 
 
 ## Testing status
 JavaScript syntax and fictional mocked-DOM model checks passed for fresh empty data, independent room opening, 32-seat geometry, warning/removal/undo, exclusion from questioning, timer boundaries, active movement persistence, return, lesson archive, previous core seating/attendance/history/CSV parsing, encryption and restored backup compatibility. Physical iPad rendering, Apple Pencil gestures, imports, clipboard, offline service worker, actual IndexedDB migration and browser reload behaviours need device acceptance tests. No real pupil data accessed and no GitHub changes published.
+
+## 3.9.1 iPad layout and alert fixes
+- Fit all now fills both available width and height in teaching mode. The independent room editor keeps the original room aspect ratio. Fit width and manual zoom remain available.
+- Square teaching cards expand within safe neighbor/room/furniture bounds without changing stored desk positions. Dense or irregular rooms may still need zoom. The card uses a compact bounded layout; if there are too many flags, the remaining flags are represented by a +N indicator and remain visible in the pupil panel. Very small cards prioritize the name instead of the photo.
+- Pupil action buttons have textual labels and muted colors: green participation/return, amber W1, red W2, distinct movement colors.
+- Overdue toilet visits trigger an in-app banner across classes, with Acknowledge or Mark returned. Acknowledgement is stored on the visit; it does not stop the timer. In-app visual alerts only, no sound or background OS notifications.
+- Model regression tests and a geometric non-overlap check at 1140 x 600 CSS pixels passed for all 32 split-block seats (106–107 px each). An overdue test verifies acknowledgement suppresses the banner while the pupil remains out. Actual iPad visual layout, text fitting and touch input remain to be checked.
+
+## 3.9.2 tidy interface and complete backups
+Routine labels now say Pupil name, Pupil photo and Local workspace. The test-release and school data approval notice remain in Settings and storage security warnings. No real pupil data should be used before school approval and security review.
+
+Settings > Appearance & classroom defaults saves preferred Fit all/Fit width, open classes in focus mode, startup privacy and snap preference. These preferences are part of the same encrypted local database and exported backup. The focus preference applies when opening a class and privacy preference when reopening the app. Manual zoom, current focus/privacy toggles, room/editor selection and row-move mode are temporary. All earlier editable flags, timer thresholds, favourites, classrooms and seating plans remain persistently saved.
+
+Back up now presents two explicit formats: standard readable JSON or optional separately passphrase-encrypted JSON. One complete, timestamped file contains all app data, photos, settings, current lesson records and rooms. Save to the approved school OneDrive folder via the file picker. Confirm only once saved. A standard backup must stay in approved school storage. Restore replaces the current workspace, not merges it; your local storage authentication mode and key are not exported or changed by restoration. No GitHub, OneDrive auto-sync or additional external services.
+
+The model tests additionally verified appearance preferences restored from an AES-GCM snapshot along with room names, and the backup choice panel opens. Actual file picker, iPad rendering, local browser storage and OneDrive restore must be acceptance-tested on the device using fictional records.
+
+## 3.9.3 reset workspace
+Settings > Reset workspace presents two deliberate destructive operations:
+- Start new academic year: remove all class-linked pupil data, photos, strategies, seating variants, current and historical lesson records. Keep room layouts/furniture, custom flag categories and icons, timer thresholds and appearance defaults.
+- Reset entire workspace: clear all user-created classes and rooms/preferences; retain one empty default standard classroom template. Both operations preserve the current local authentication mode and encryption key, previously exported backups and deployment files.
+
+The reset screen offers a complete backup first. Acknowledgement plus typed confirmation (NEW YEAR or RESET) is required. Save the previous academic year's backup to approved school storage and follow school retention rules. Reset writes a replacement sealed record atomically before updating the in-memory workspace. The model tests covered successful year and full resets, the unchanged key, and a simulated failed write preserving old data. Physical iPad testing of IndexedDB and restore is still required with fictional pupils.
