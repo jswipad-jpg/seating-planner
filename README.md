@@ -1,7 +1,7 @@
-# ClassView 3.18.0 — fictional-data test release
+# ClassView 3.19.1 — fictional-data test release
 
 ## Install
-Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.18.0. Do not clear browser data to refresh.
+Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.19.1. Do not clear browser data to refresh.
 
 Use the separate 3.8 fictional import pack for testing. A fresh install has no learner data; the standard blank classroom template has 32 seat positions.
 
@@ -195,3 +195,27 @@ In Swap seats, tap two occupied seats or an occupied and empty seat. Choose Just
 ## 3.18.0 guided pupil review and behaviour reasons
 Class setup now shows one pupil at a time at Seating requirements. Review name/photo, imported strategies, flags and current generated strategies; confirm front-row/no-cold-call/locked-seat options and named keep-apart/together preferences. Swipe the photo/name area or use Previous/Next; edits are committed on navigation, including Save & exit. A front-row wording hint is only a suggestion, not an automatic seating rule. The final pupil advances to Arrange seating. Generate seating uses a constrained, bounded search and automatically opens a visual preview on success. If no valid plan is found, an error explains the problem without advancing or changing the existing plan. Finish without generating and manual arrangement are still available.
 Settings are grouped by teaching and behaviour, pupils and classroom, privacy and security, backup and restore, and workspace. Warning and removal reasons can be edited; the teacher selects the category (or Not specified) and can add a factual note before saving. Reasons/notes are stored in lesson history and CSV export, not cover PDFs. Existing records retain their original reason even if a reason is renamed. A year reset keeps the reason list; full reset restores defaults. No change to storage keys or backup envelope. Test with the previous fictional import pack. Actual iPad gestures and layout require device testing.
+
+## 3.18.1 Settings spacing
+Settings uses independently stacked columns on landscape iPads and a single-column layout on smaller screens. Group headings have deliberate margins, rows are more compact, and buttons remain at least 44 CSS pixels high. No changes to data or storage.
+
+## 3.18.2 Removal visibility
+A removed pupil remains in their usual seat, with a prominent red REMOVED banner, red outline, muted photo, and name. Removed count is shown in the teaching summary, and the card remains tappable for review/undo. Privacy mode does not reveal behaviour markers or removal counts. End lesson clears the live removal indicator but retains the history.
+
+## 3.18.3 Restorative conversations
+Settings > Teaching & behaviour > Restorative conversations is opt-in (off by default). When enabled, a W2 removal creates one restorative conversation reminder, linked to the pupil and removal event, in Follow-ups. No extra reminder is created for W1 or for an already removed pupil. Turning the setting off affects future removals only. Pending automated reminders are cancelled if the associated removal is undone or voided, while completed conversations are retained and show that the source was corrected. Manual restorative conversation reminders can be added independently. The setting is stored with the existing workspace, retained by academic-year reset, and cleared by full reset. No behaviour notes are duplicated into the reminder or exported to cover PDFs.
+
+## 3.18.4 Warning recording reminder
+Settings > Teaching & behaviour > Warning recording reminder. Off by default; enable and edit the question. When enabled, recording W1 requires selecting Yes or Not yet before saving. Not yet still records the warning. The original question and response appear in lesson history and the history CSV; they are not used for cover PDFs. No prompt is added for W2. Setting is kept by academic-year reset, and removed by full reset.
+
+## 3.18.5 Optional W2 strategy reminder
+Settings > Teaching & behaviour > Strategy reminder before removal (off by default). When enabled and the pupil has recorded strategies, W2 displays teaching strategies and existing ClassView strategies before saving. The initial W1 workflow is unchanged. Tried / Not yet / Not applicable is an entirely optional response, and recording a removal never depends on it. No strategies or sensitive note text are copied into behaviour history; only the optional response is stored and exported in history CSV. The setting persists across academic-year reset and is cleared by full reset. No change to storage keys or backup envelope.
+
+## 3.19.0 Behaviour dashboard
+Open Insights > class Behaviour dashboard, or Manage class > Records and exports. Filter class/pupil and lesson period; see W1/W2 totals and attended pupil-lesson rates, trends, and pupil before/after comparisons. Context is recorded prospectively at lesson start and monitored during ordinary actions/render and at end. It records a seat label and fingerprints of seating/adjacent peers and strategy version, not copied strategy text. Lessons with changed context mid-lesson or missing context are not used in before/after comparisons. Up to five attended lessons on each side of the latest stable change are compared; other changing context and small samples are flagged. Older records count in totals but cannot be used retrospectively to assign seating/strategy context. Observed differences do not establish causation. Existing local storage/backup envelope unchanged.
+
+## 3.19.1 Group insights and dark appearance
+Behaviour dashboard includes SEND (SEN/EHCP/SEND), non-SEND, PP, non-PP, individual configured or historically observed flags and no-flags groups. Membership is captured alongside new lesson contexts, with mid-lesson changes and older unknown membership excluded from group rates. Groups overlap. Small attended samples are marked. Appearance in Settings > Pupils & classroom > Teaching view & room defaults offers Light, Dark and Match iPad appearance. Saved locally and in the existing backup preferences. Pupil photos are not inverted and cover PDFs remain print-oriented.
+
+## 3.20.0 Class reward wheel and secret student
+One weighted wheel spin per lesson, with the current praise/bonus thresholds and chance settings. The selected reward applies to all present pupils meeting its threshold. No subsequent spin in the same lesson. Old archived individual reward records remain unchanged; an unrecorded legacy individual draw is superseded if a new wheel is spun. The secret student is manually selected after attendance, from present pupils who are not out of class or removed. The identity is hidden until explicitly opened by the teacher, with a manual met/not met/not assessed decision and separately configurable individual reward. Both features remain local and are archived in lesson history.
