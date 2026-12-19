@@ -1,7 +1,7 @@
-# ClassView 3.15.0 — fictional-data test release
+# ClassView 3.16.0 — fictional-data test release
 
 ## Install
-Before updating, export a backup from 3.8 and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.15.0. Do not clear browser data to refresh.
+Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.16.0. Do not clear browser data to refresh.
 
 Use the separate 3.8 fictional import pack for testing. A fresh install has no learner data; the standard blank classroom template has 32 seat positions.
 
@@ -185,3 +185,6 @@ Embedded font load is optional and times out safely; the PDF falls back to a nat
 
 ## 3.15.0 teaching and management separation
 Teaching toolbar retains attendance, selection, manual swaps, movement, undo and end lesson. Class cards lead to Manage class, which groups pupil setup, classroom/seating setup, imports, history and cover exports. Normal teaching header includes Find pupil and Manage class; these are hidden in focus mode. Classroom assignment, regeneration and clearing are management actions. Pupil Strategies and the random selection popup now have a derived ClassView strategies section for no cold call, front row, locked seat, keep-apart reasons and keep-together names. The imported/manual strategies remain editable; derived strategies update whenever settings change. The with-strategies cover PDF also includes no-cold-call, front-row and locked-seat guidance; no named seating restrictions or reasons are exported.
+
+## 3.16.0 classroom interaction and setup
+Tap an occupied seat in teaching mode to open pupil actions. The first action is Record answer, which records exactly one tick and closes the panel; Close or tapping the backdrop dismisses without recording a tick. Privacy mode opens an anonymous seat-only participation panel. Attendance and swap modes retain their original tap actions. Pupil detail and strategy saves close the panel after local save succeeds, and unsaved edits are still guarded. Keep-apart restrictions support a shared optional reference note, visible from either pupil, alongside the categorical reason. Notes are intentionally omitted from cover PDF system strategies. Use brief references instead of copying sensitive correspondence. Class setup progresses through 12 single-topic screens; subject, year, colour and classroom use choices; custom subject/year are supported. Skip optional sections or save and exit, then use Manage class. Completing a lesson returns Home and clears live status; opening a class for teaching starts a fresh lesson. No change to encryption/storage keys or backup envelope.
