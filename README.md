@@ -1,7 +1,7 @@
-# ClassView 3.9.3 — fictional-data test release
+# ClassView 3.14.0 — fictional-data test release
 
 ## Install
-Before updating, export a backup from 3.8 and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.9.3. Do not clear browser data to refresh.
+Before updating, export a backup from 3.8 and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.14.0. Do not clear browser data to refresh.
 
 Use the separate 3.8 fictional import pack for testing. A fresh install has no learner data; the standard blank classroom template has 32 seat positions.
 
@@ -50,3 +50,132 @@ Settings > Reset workspace presents two deliberate destructive operations:
 - Reset entire workspace: clear all user-created classes and rooms/preferences; retain one empty default standard classroom template. Both operations preserve the current local authentication mode and encryption key, previously exported backups and deployment files.
 
 The reset screen offers a complete backup first. Acknowledgement plus typed confirmation (NEW YEAR or RESET) is required. Save the previous academic year's backup to approved school storage and follow school retention rules. Reset writes a replacement sealed record atomically before updating the in-memory workspace. The model tests covered successful year and full resets, the unchanged key, and a simulated failed write preserving old data. Physical iPad testing of IndexedDB and restore is still required with fictional pupils.
+
+## 3.9.4 pupil navigation and popup controls
+The Lesson, Strategies and Details tabs use the same header and remain available in the pupil details editor and strategy editor. Save changes stays in Details; unsaved form or strategy changes prompt before switching tabs or closing. The class setup editor retains its original wizard workflow.
+
+Popups now have a persistent top Close button, with the contents scrolling inside the dialog rather than hiding the close control at the bottom of a long panel. Class setup and confirmation messages also have explicit close controls. Closing a confirmation cancels that action. Closing is blocked only during a pending workspace reset/storage operation.
+
+Mocked-DOM regression tests confirmed all three pupil tabs in Details, cancellation of a tab change with unsaved edits, successful tab navigation after confirmation, explicit dialog closure, and the existing reset/storage/seating tests. Actual touch scrolling and popup dismissal must still be checked on iPad.
+
+## 3.9.5 popup dismissal
+Unified opening and dismissal for all panels, with an explicit hidden state and safe handling of stale edit guards. Close cancels confirmations, and unsaved pupil edits still require confirmation. No storage format changes.
+
+## 3.10.0 flags and cover PDFs
+All pupil flags remain in the card. Dense cards reduce portrait size and scroll their flag region if space is genuinely insufficient; tap flags to open teaching strategies. Cover PDF is accessible from class cards and the normal teaching toolbar (exit focus first). Select photo, flag and strategy inclusion. All PDF creation is local and works offline; exported PDFs are unencrypted. Each landscape A4 page carries the ClassView logo, generated date/time, page number and confidentiality notice. Names, photos (if selected), and flags where space permits are on the map; full flags and strategies (if selected) are on seat-numbered two-column reference pages. The reference pages include all pupils, flags and teaching strategies selected, with seat numbers and unseated pupils. No storage schema changes.
+
+## 3.10.1 refreshed cover document
+Modern, print-friendly ClassView-branded layout with rounded seat cards, consistent typography, actual portraits, coloured flag tags and a compact confidentiality footer. Reference pages omit pupils with no selected information unless unseated or the name could not fit on the plan. All selected flags and strategies remain on the reference pages; very dense seats may refer to the reference pages for flags. Generated locally, without changes to storage.
+
+## 3.10.2 uniform cover cards and separate export choices
+Fixed portrait, name and flag areas on ordinary seating cards; unusually long names may use a smaller size or refer to the pupil information page. Reference cards match seating cards. Choose Without strategies or With strategies directly in the export panel. Flags and photos remain separate controls. Without strategies never prints strategy notes; flag references remain available if flags are selected.
+
+## 3.10.3 consistent PDF font
+Inter is embedded in the app for offline PDF creation. Pupil names use regular weight, not heavy bold. The font is loaded before generating a PDF; other scripts use available fallback glyphs if necessary. No changes to the app interface or storage.
+
+## Inter font licence
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+## 3.11.0 individual lesson rewards
+End lesson opens a lesson summary and optional individual draw. Default thresholds: 2 ticks for praise (50% chance); 3+ ticks for praise (50%), bonus (25%) or no reward (25%). Settings allow custom names, thresholds and probabilities. Absent pupils are excluded. Privacy mode prevents individual reveal. Results can be revealed individually or together; pending rolls are saved locally and reused on reopening. Saving rewards closes the lesson and records each draw outcome with ticks in history and CSV, not actual MIS issuance. New academic year retains reward settings; full reset restores defaults. Cover PDF no longer includes the seat-reference explanatory footer sentence.
+
+## 3.12.0 follow-ups
+Pupil Lesson panel has Add follow-up. Categories: positive home contact, pastoral/friendship, behaviour, learning/support, safeguarding administration, other. Routine reminders support a short optional next-action note; pastoral and safeguarding have no free-text field. Safeguarding reminders require confirmation of immediate action/reporting and are not CPOMS records. Outstanding and completed reminders are available across classes in Follow-ups, with filters and mark done/reopen/delete. The end-lesson summary links to class follow-ups. Data stays in existing local storage and workspace backups, and is excluded from cover PDFs and lesson history CSV. Pupil/class deletion and workspace resets remove associated reminders. Privacy mode blocks details and hides the count.
+
+## 3.13.0 follow-up notes and seating pair reasons
+Pastoral and safeguarding follow-ups now have optional free-text notes (500 characters). Safeguarding still requires immediate action/reporting confirmation; the app is not the safeguarding case record. Notes are kept on the follow-up list, not cover PDFs or history exports. Keep apart now has a pupil-by-pupil editor with a reason selection. Pairings are visible from either pupil, existing restrictions remain effective, and reasons appear in the private Strategies panel. Pairing records are removed when a pupil is deleted and follow the existing backup/reset behaviour.
+
+## 3.14.0 pupil picker and no cold call
+Select pupil opens a prominent pupil card with a Record answer button, teaching strategies, select another and close without tick. A record action adds one tick and returns to the seating plan. No cold call is a distinct pupil preference, shown as an NC icon/label in teaching mode and hidden in privacy mode. Set it manually on new pupils, edit details, review as a class, or select it in class list/strategy CSV and Word photo sheet import previews. Some common phrases are suggested from text during CSV import, but all options remain editable; review the full class manually. No cold call pupils are excluded from random questions only, not manual ticks or rewards.
