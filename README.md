@@ -1,7 +1,7 @@
-# ClassView 3.17.0 — fictional-data test release
+# ClassView 3.18.0 — fictional-data test release
 
 ## Install
-Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.17.0. Do not clear browser data to refresh.
+Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.18.0. Do not clear browser data to refresh.
 
 Use the separate 3.8 fictional import pack for testing. A fresh install has no learner data; the standard blank classroom template has 32 seat positions.
 
@@ -191,3 +191,7 @@ Tap an occupied seat in teaching mode to open pupil actions. The first action is
 
 ## 3.17.0 temporary and permanent seat swaps
 In Swap seats, tap two occupied seats or an occupied and empty seat. Choose Just this lesson, Permanent change or Cancel. Lesson-only seating survives reopening and is restored when the lesson is finished; Restore normal seating in the swap toolbar reverts it early. Undo restores both the temporary arrangement and the permanent baseline. Permanent swaps on seats not affected by existing temporary moves remain available. If a chosen seat has a temporary move, restore usual seats before making a permanent change there. Regeneration, room reassignment, placing previously unseated pupils, replacing class lists, and layout edits in rooms with temporary changes require normal seating to be restored first. Saved plans and cover PDFs use usual seating. Existing backups remain readable. Do not downgrade while a temporary seating plan is active.
+
+## 3.18.0 guided pupil review and behaviour reasons
+Class setup now shows one pupil at a time at Seating requirements. Review name/photo, imported strategies, flags and current generated strategies; confirm front-row/no-cold-call/locked-seat options and named keep-apart/together preferences. Swipe the photo/name area or use Previous/Next; edits are committed on navigation, including Save & exit. A front-row wording hint is only a suggestion, not an automatic seating rule. The final pupil advances to Arrange seating. Generate seating uses a constrained, bounded search and automatically opens a visual preview on success. If no valid plan is found, an error explains the problem without advancing or changing the existing plan. Finish without generating and manual arrangement are still available.
+Settings are grouped by teaching and behaviour, pupils and classroom, privacy and security, backup and restore, and workspace. Warning and removal reasons can be edited; the teacher selects the category (or Not specified) and can add a factual note before saving. Reasons/notes are stored in lesson history and CSV export, not cover PDFs. Existing records retain their original reason even if a reason is renamed. A year reset keeps the reason list; full reset restores defaults. No change to storage keys or backup envelope. Test with the previous fictional import pack. Actual iPad gestures and layout require device testing.
