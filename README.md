@@ -1,4 +1,4 @@
-# ClassView 3.24.0 — deployment
+# ClassView 3.24.1 — deployment
 
 ## Install
 Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.24.0. Do not clear browser data to refresh.
@@ -231,3 +231,6 @@ Single-panel restorative workflow, optional discussion and action chips, support
 
 ## 3.24.0
 Separate autosaving restorative notes, support bank, tracked interventions, default review after three attended subsequent lessons. Reviews appear in Follow-ups and end-of-lesson notices.
+
+## 3.24.1
+Icon-led support menu and concrete classroom strategy labels; refreshed student-facing prompts. Existing pupil records are unchanged.
