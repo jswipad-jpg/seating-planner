@@ -237,3 +237,12 @@ Icon-led support menu and concrete classroom strategy labels; refreshed student-
 
 ## 3.25.0
 Full-screen restorative, support, review and email screens. Shorter default support bank, simplified seating preferences and visible Monitoring and Action required sections. Existing customised banks and records retained.
+
+## 3.25.1
+Restorative support includes a full classroom map editor with multiple draft moves, undo, reset, and one save. Regular and lesson-only changes remain distinct; records and emails describe the intervention in plain language rather than seat numbers. Existing seat-number labels are translated on display, not overwritten. Expanded flag symbol choices retain existing assignments. Optional AI email drafting uses a generic placeholder-only prompt and merges selected pupil details locally; no AI service is connected and no pupil data is sent by ClassView. Review all drafts before sending.
+
+## 3.26.0
+Replaced the experimental placeholder-based AI handoff with an improved, entirely local restorative email drafter. Recipient-specific closing wording, independent tone and length controls, formatted action summaries, explicit warning and removal facts, and review deduplication. Extra warning notes, individual conversation notes, further actions, support personalisation and review comments are opt-in. Recipient details and manual draft edits are not saved. Outlook, Mail and Copy remain available. Existing mail tone preferences migrate with no change to the storage schema. No external AI service or network access added.
+
+## 3.27.0
+Class planning overview is accessible from Home (current class) and Manage class. It groups existing matching written strategies and actual seating/questioning preferences, offers editable suggested planning categories, shows overlapping pupil flag counts, recent attendance-aware recorded answer counts, recent warnings/removals and linked intervention reviews. Next-lesson reminders can apply to the whole class or an optional pupil; outstanding reminders appear before deliberately starting a new lesson, remain until explicitly completed/deleted, and do not interrupt resuming a lesson. Completed reminders can be reopened. All planning fields are included in the existing encrypted local storage and complete backup; orphaned pupil reminders and obsolete category assignments are removed on save. Privacy mode blocks individual planning information. No network connection, AI or new service is required.
