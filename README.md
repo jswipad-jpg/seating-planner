@@ -1,7 +1,7 @@
-# ClassView 3.14.0 — fictional-data test release
+# ClassView 3.15.0 — fictional-data test release
 
 ## Install
-Before updating, export a backup from 3.8 and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.14.0. Do not clear browser data to refresh.
+Before updating, export a backup from 3.8 and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.15.0. Do not clear browser data to refresh.
 
 Use the separate 3.8 fictional import pack for testing. A fresh install has no learner data; the standard blank classroom template has 32 seat positions.
 
@@ -179,3 +179,9 @@ Pastoral and safeguarding follow-ups now have optional free-text notes (500 char
 
 ## 3.14.0 pupil picker and no cold call
 Select pupil opens a prominent pupil card with a Record answer button, teaching strategies, select another and close without tick. A record action adds one tick and returns to the seating plan. No cold call is a distinct pupil preference, shown as an NC icon/label in teaching mode and hidden in privacy mode. Set it manually on new pupils, edit details, review as a class, or select it in class list/strategy CSV and Word photo sheet import previews. Some common phrases are suggested from text during CSV import, but all options remain editable; review the full class manually. No cold call pupils are excluded from random questions only, not manual ticks or rewards.
+
+## 3.14.1 cover export reliability
+Embedded font load is optional and times out safely; the PDF falls back to a native sans-serif face. Photos decode one at a time and each page is compressed immediately, then its canvas is released. If a canvas or JPEG encoder fails, the export retries at lower resolution. Unavailable photos fall back to initials; unavailable logo uses the grid mark. Safe error codes distinguish canvas (01), JPEG (02), PDF assembly (03) and other (04). The app still generates the PDF locally and retains the same data and storage key.
+
+## 3.15.0 teaching and management separation
+Teaching toolbar retains attendance, selection, manual swaps, movement, undo and end lesson. Class cards lead to Manage class, which groups pupil setup, classroom/seating setup, imports, history and cover exports. Normal teaching header includes Find pupil and Manage class; these are hidden in focus mode. Classroom assignment, regeneration and clearing are management actions. Pupil Strategies and the random selection popup now have a derived ClassView strategies section for no cold call, front row, locked seat, keep-apart reasons and keep-together names. The imported/manual strategies remain editable; derived strategies update whenever settings change. The with-strategies cover PDF also includes no-cold-call, front-row and locked-seat guidance; no named seating restrictions or reasons are exported.
