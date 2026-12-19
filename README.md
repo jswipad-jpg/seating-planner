@@ -1,7 +1,7 @@
-# ClassView 3.19.1 — fictional-data test release
+# ClassView 3.23.0 — deployment
 
 ## Install
-Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.19.1. Do not clear browser data to refresh.
+Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.23.0. Do not clear browser data to refresh.
 
 Use the separate 3.8 fictional import pack for testing. A fresh install has no learner data; the standard blank classroom template has 32 seat positions.
 
@@ -214,7 +214,7 @@ Settings > Teaching & behaviour > Strategy reminder before removal (off by defau
 ## 3.19.0 Behaviour dashboard
 Open Insights > class Behaviour dashboard, or Manage class > Records and exports. Filter class/pupil and lesson period; see W1/W2 totals and attended pupil-lesson rates, trends, and pupil before/after comparisons. Context is recorded prospectively at lesson start and monitored during ordinary actions/render and at end. It records a seat label and fingerprints of seating/adjacent peers and strategy version, not copied strategy text. Lessons with changed context mid-lesson or missing context are not used in before/after comparisons. Up to five attended lessons on each side of the latest stable change are compared; other changing context and small samples are flagged. Older records count in totals but cannot be used retrospectively to assign seating/strategy context. Observed differences do not establish causation. Existing local storage/backup envelope unchanged.
 
-## 3.19.1 Group insights and dark appearance
+## 3.23.0 Group insights and dark appearance
 Behaviour dashboard includes SEND (SEN/EHCP/SEND), non-SEND, PP, non-PP, individual configured or historically observed flags and no-flags groups. Membership is captured alongside new lesson contexts, with mid-lesson changes and older unknown membership excluded from group rates. Groups overlap. Small attended samples are marked. Appearance in Settings > Pupils & classroom > Teaching view & room defaults offers Light, Dark and Match iPad appearance. Saved locally and in the existing backup preferences. Pupil photos are not inverted and cover PDFs remain print-oriented.
 
 ## 3.20.0 Class reward wheel and secret student
@@ -225,3 +225,6 @@ Edit up to 24 segments (names, threshold, chance, colour, no-reward option). The
 
 ## 3.22.0 Restorative practice
 Optional structured Prepare / Understand / Reflect / Reinforce / Support / Reset prompts, teacher-recorded status and observations, expectations, support and follow-up. Linked removal uses active W1 and W2 from the same lesson. Optional reviews count attended lessons started after the recorded conversation. Communication drafts use local templates, no AI/API or external pupil data processing; recipient name and email draft are not saved. Teacher reviews, opens mail client or copies, and marks contacted manually. Pupil tab, follow-ups, history and behaviour dashboard expose records while privacy mode blocks access. Academic-year reset retains prompt preferences only.
+
+## 3.23.0
+Single-panel restorative workflow, optional discussion and action chips, supportive editable email drafts, Outlook and default mail handoffs plus copy. Outlook app launch must be checked on iPad.
