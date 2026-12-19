@@ -1,7 +1,7 @@
-# ClassView 3.16.0 — fictional-data test release
+# ClassView 3.17.0 — fictional-data test release
 
 ## Install
-Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.16.0. Do not clear browser data to refresh.
+Before updating, export a backup from your currently installed version and confirm you can locate it. Replace the six application files in your existing GitHub Pages repository, keeping the same URL and browser storage. Do not upload any pupil data, backup or photo sheet to GitHub. Reload online; Settings should show 3.17.0. Do not clear browser data to refresh.
 
 Use the separate 3.8 fictional import pack for testing. A fresh install has no learner data; the standard blank classroom template has 32 seat positions.
 
@@ -188,3 +188,6 @@ Teaching toolbar retains attendance, selection, manual swaps, movement, undo and
 
 ## 3.16.0 classroom interaction and setup
 Tap an occupied seat in teaching mode to open pupil actions. The first action is Record answer, which records exactly one tick and closes the panel; Close or tapping the backdrop dismisses without recording a tick. Privacy mode opens an anonymous seat-only participation panel. Attendance and swap modes retain their original tap actions. Pupil detail and strategy saves close the panel after local save succeeds, and unsaved edits are still guarded. Keep-apart restrictions support a shared optional reference note, visible from either pupil, alongside the categorical reason. Notes are intentionally omitted from cover PDF system strategies. Use brief references instead of copying sensitive correspondence. Class setup progresses through 12 single-topic screens; subject, year, colour and classroom use choices; custom subject/year are supported. Skip optional sections or save and exit, then use Manage class. Completing a lesson returns Home and clears live status; opening a class for teaching starts a fresh lesson. No change to encryption/storage keys or backup envelope.
+
+## 3.17.0 temporary and permanent seat swaps
+In Swap seats, tap two occupied seats or an occupied and empty seat. Choose Just this lesson, Permanent change or Cancel. Lesson-only seating survives reopening and is restored when the lesson is finished; Restore normal seating in the swap toolbar reverts it early. Undo restores both the temporary arrangement and the permanent baseline. Permanent swaps on seats not affected by existing temporary moves remain available. If a chosen seat has a temporary move, restore usual seats before making a permanent change there. Regeneration, room reassignment, placing previously unseated pupils, replacing class lists, and layout edits in rooms with temporary changes require normal seating to be restored first. Saved plans and cover PDFs use usual seating. Existing backups remain readable. Do not downgrade while a temporary seating plan is active.
